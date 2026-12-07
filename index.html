@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101114">
-<title>OFERTAS VIP | Central de ofertas 2.4</title>
+<title>OFERTAS VIP | Central de ofertas 2.5</title>
 <style>
 :root{
  --bg:#0d0e11;--panel:#15171b;--panel2:#1b1e23;--panel3:#22262c;--line:#2a2e35;
@@ -53,7 +53,7 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;
 .batch-metric{padding:13px;border:1px solid var(--line);border-radius:12px;background:#15171b}
 .batch-metric b{font-size:20px;display:block;color:var(--gold2)}.batch-metric span{font-size:9px;color:var(--muted)}
 
-/* Importar link — experiência guiada 2.3 */
+/* Importar link — experiência guiada 2.5 */
 .quick-import-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:15px}
 .quick-buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
 .quick-status{margin-top:13px;padding:12px 13px;border-radius:10px;background:rgba(136,171,214,.08);border:1px solid rgba(136,171,214,.2);color:#b9cce3;font-size:11px;line-height:1.6}
@@ -275,7 +275,7 @@ function openModal(){if(!$('settingShopee').checked&&!$('settingMl').checked)toa
 function closeModal(){$('offerModal').classList.remove('open');$('offerForm').reset();$('offerStore').value=$('settingShopee').checked?'Shopee':'Mercado Livre';}
 function navigate(page){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('crumbName').textContent=({dashboard:'Visão geral',offers:'Minhas ofertas',quick:'Importar link',batch:'Pesquisa em lote',reports:'Relatórios',settings:'Configurações'})[page]||'Visão geral';$('sidebar').classList.remove('open');if(page==='offers')filterOffers();}
 function storeSettings(){setting.shopee=$('settingShopee').checked;setting.ml=$('settingMl').checked;setting.auto=$('settingAuto').checked;setting.interval=$('settingInterval').value;if($('channelUrl'))setting.channelUrl=$('channelUrl').value.trim();if($('messageTemplate'))setting.messageTemplate=$('messageTemplate').value;Object.entries(setting).forEach(([k,v])=>{if(KEYS[k])localStorage.setItem(KEYS[k],String(v));});}
-function downloadBackup(){let data={app:'OFERTAS VIP',version:2.4,exportedAt:new Date().toISOString(),settings:setting,offers};let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='backup-ofertas-vip.json';a.click();URL.revokeObjectURL(a.href);toast('Backup preparado para baixar.');}
+function downloadBackup(){let data={app:'OFERTAS VIP',version:2.5,exportedAt:new Date().toISOString(),settings:setting,offers};let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='backup-ofertas-vip.json';a.click();URL.revokeObjectURL(a.href);toast('Backup preparado para baixar.');}
 
 function safeUrl(value){try{let u=new URL(String(value||'').trim());return (u.protocol==='https:'||u.protocol==='http:')?u:null;}catch{return null;}}
 function renderBatchCounts(){let ml=offers.filter(o=>o.store==='Mercado Livre');$('batchOfferCount').textContent=ml.length;$('batchPendingCount').textContent=ml.filter(o=>o.status==='pending').length;}
@@ -292,7 +292,7 @@ let quickResolvedOffer=null;let quickProductImage='';
 function setQuickStatus(message,type=''){$('quickLookupStatus').textContent=message;$('quickLookupStatus').className='quick-status'+(type?' '+type:'');}
 function detectStoreFromUrl(u){const h=u.hostname.toLowerCase();if(h.includes('shopee'))return 'Shopee';if(h.includes('mercadolivre')||h.includes('mercadolibre')||h==='meli.la'||h.endsWith('.meli.la'))return 'Mercado Livre';return 'Outra loja';}
 function extractMlItemId(u){const all=(u.pathname+' '+u.search+' '+u.hash).match(/MLB-?\d{7,}/ig)||[];if(!all.length)return null;return all[0].replace(/-/g,'').toUpperCase();}
-function isMlShortLink(u){const h=u.hostname.toLowerCase();return h==='meli.la'||h.endsWith('.meli.la')||(h==='mercadolivre.com'&&u.pathname.toLowerCase().startsWith('/sec/'))||(h==='www.mercadolivre.com.br'&&u.pathname.toLowerCase().startsWith('/sec/'));}
+function isMlShortLink(u){const h=u.hostname.toLowerCase().replace(/^www\./,'');const path=u.pathname.toLowerCase();const shortDomains=['mercadolivre.com','mercadolivre.com.br','mercadolibre.com','mercadolibre.com.br'];return h==='meli.la'||h.endsWith('.meli.la')||(shortDomains.includes(h)&&path.startsWith('/sec/'));}
 function formatBRL(value){if(typeof value!=='number'||!Number.isFinite(value))return '';return new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value);}
 async function lookupMlShortLink(shortUrl){
   // Serviço externo de consulta de links curtos do Mercado Livre. Não é uma API oficial do programa de afiliados.
