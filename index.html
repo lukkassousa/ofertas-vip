@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OFERTAS VIP — Painel</title>
+<style>
+:root{--bg:#0b0b0d;--panel:#151518;--panel2:#1d1d21;--gold:#c9a24a;--gold2:#e5c779;--text:#f5f2ea;--muted:#aaa6a0;--line:#333238;--green:#62c58b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#292116 0,transparent 30%),var(--bg);color:var(--text);font:15px/1.5 Arial, sans-serif}
+header{padding:25px clamp(18px,4vw,54px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-size:22px;font-weight:800;letter-spacing:2px}.brand span{color:var(--gold)}
+.status{border:1px solid #315e43;color:#9be0b4;border-radius:99px;padding:7px 12px;font-size:12px}
+main{max-width:1180px;margin:30px auto;padding:0 18px 50px}.intro{margin-bottom:25px}.intro h1{font-size:clamp(26px,4vw,38px);margin:0 0 6px}.intro p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel),#121214);border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0}.wide{grid-column:span 8}.side{grid-column:span 4}.half{grid-column:span 6}.full{grid-column:1/-1}
+h2{font-size:16px;margin:0 0 16px}.metric{font-size:32px;font-weight:800;color:var(--gold2)}.muted{color:var(--muted);font-size:13px}
+label{display:block;font-size:13px;color:#d5d0c6;margin:12px 0 6px}input,select,textarea{width:100%;background:#0e0e10;color:var(--text);border:1px solid #414047;border-radius:9px;padding:11px 12px;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--gold)}textarea{min-height:95px;resize:vertical}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.row>*{flex:1}
+button{border:0;border-radius:9px;padding:11px 15px;font-weight:700;cursor:pointer;background:var(--gold);color:#17130a}button.secondary{background:#28272c;color:var(--text);border:1px solid var(--line)}button:disabled{opacity:.45;cursor:not-allowed}
+.toggle{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.toggle:last-child{border:0}.toggle input{width:18px;height:18px;accent-color:var(--gold)}
+.notice{border:1px solid #6a5425;background:#211b10;color:#e8d7ac;border-radius:12px;padding:13px 15px;font-size:13px;margin-top:16px}
+.offer{padding:13px 0;border-bottom:1px solid var(--line)}.offer:last-child{border:0}.offer strong{display:block}.tag{font-size:11px;color:var(--gold2);border:1px solid #65512b;padding:3px 7px;border-radius:99px;margin-left:6px}
+.empty{color:var(--muted);padding:15px 0}.footer{color:#817d76;font-size:12px;text-align:center;margin-top:25px}
+@media(max-width:760px){.wide,.side,.half{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header><div class="brand">OFERTAS <span>VIP</span></div><div class="status">● Painel local — modo demonstração</div></header>
+<main>
+<section class="intro"><h1>Painel de ofertas</h1><p>Organize suas ofertas de afiliada e prepare publicações para seu Canal do WhatsApp.</p></section>
+<div class="grid">
+<section class="card half"><h2>Resumo</h2><div class="row"><div><div class="metric" id="count">0</div><div class="muted">Ofertas cadastradas</div></div><div><div class="metric">30 min</div><div class="muted">Intervalo desejado</div></div></div></section>
+<section class="card half"><h2>Automação</h2>
+<div class="toggle"><span>Shopee habilitada</span><input id="shopee" type="checkbox" checked></div>
+<div class="toggle"><span>Mercado Livre habilitado</span><input id="ml" type="checkbox" checked></div>
+<div class="toggle"><span>Publicação automática</span><input id="auto" type="checkbox"></div>
+<label>Intervalo entre ofertas</label><select id="interval"><option value="30">A cada 30 minutos</option><option value="60">A cada 1 hora</option><option value="120">A cada 2 horas</option></select>
+<div class="muted" style="margin-top:9px">Os controles são salvos neste navegador. Ainda não enviam mensagens.</div></section>
+<section class="card wide"><h2>Cadastrar oferta</h2>
+<label>Nome do produto</label><input id="name" placeholder="Ex.: Fone Bluetooth sem fio">
+<div class="row"><div><label>Loja</label><select id="store"><option>Shopee</option><option>Mercado Livre</option></select></div><div><label>Preço (opcional)</label><input id="price" placeholder="Ex.: R$ 49,90"></div></div>
+<label>Seu link de afiliada</label><input id="link" placeholder="Cole o link gerado na plataforma">
+<label>Texto da oferta</label><textarea id="copy" placeholder="Descreva os benefícios reais do produto e a chamada para ação."></textarea>
+<div class="row" style="margin-top:13px"><button id="add">Adicionar à fila</button><button class="secondary" id="clear">Limpar campos</button></div>
+<div class="notice">Use somente links de afiliada válidos e informações verificadas. Este painel não busca produtos sozinho nesta versão.</div>
+</section>
+<section class="card side"><h2>Fila de publicações</h2><div id="queue" class="empty">Nenhuma oferta cadastrada ainda.</div><button class="secondary" id="export" style="width:100%;margin-top:12px">Exportar fila (.json)</button></section>
+<section class="card full"><h2>Conexão com WhatsApp</h2><p class="muted">A publicação em Canais do WhatsApp não está conectada nesta versão. A API oficial do WhatsApp não oferece um recurso público padrão para publicar diretamente em Canais. Não conecte seu número por extensões desconhecidas nem compartilhe códigos de verificação.</p><div class="notice">Próxima etapa técnica: validar uma forma de publicação compatível com Canais e, separadamente, integrar as APIs oficiais de afiliados da Shopee e do Mercado Livre. Não há garantia de que todas essas integrações tenham plano gratuito.</div></section>
+</div>
+<div class="footer">OFERTAS VIP • Protótipo inicial • Seus dados ficam neste navegador enquanto não exportados.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);let offers=JSON.parse(localStorage.getItem('ov_offers')||'[]');
+['shopee','ml','auto','interval'].forEach(id=>{let v=localStorage.getItem('ov_'+id);if(v!==null){if($(id).type==='checkbox')$(id).checked=v==='true';else $(id).value=v;}$(id).addEventListener('change',()=>localStorage.setItem('ov_'+id,$(id).type==='checkbox'?$(id).checked:$(id).value));});
+function render(){ $('count').textContent=offers.length;$('queue').innerHTML=offers.length?offers.map((o,i)=>`<div class="offer"><strong>${esc(o.name)} <span class="tag">${esc(o.store)}</span></strong><div class="muted">${esc(o.price||'Preço não informado')} · ${esc(o.link)}</div><button class="secondary" style="margin-top:8px;padding:6px 9px" onclick="removeOffer(${i})">Remover</button></div>`).join(''):'<div class="empty">Nenhuma oferta cadastrada ainda.</div>';localStorage.setItem('ov_offers',JSON.stringify(offers));}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+window.removeOffer=i=>{offers.splice(i,1);render();};
+$('add').onclick=()=>{let name=$('name').value.trim(),link=$('link').value.trim();if(!name||!link){alert('Preencha o nome do produto e o link de afiliada.');return;}try{let u=new URL(link);if(!['http:','https:'].includes(u.protocol))throw 0;}catch{alert('Informe um link válido começando com https://');return;}offers.push({name,store:$('store').value,price:$('price').value.trim(),link,copy:$('copy').value.trim(),createdAt:new Date().toISOString()});['name','price','link','copy'].forEach(id=>$(id).value='');render();};
+$('clear').onclick=()=>['name','price','link','copy'].forEach(id=>$(id).value='');
+$('export').onclick=()=>{let blob=new Blob([JSON.stringify({settings:{shopee:$('shopee').checked,ml:$('ml').checked,auto:$('auto').checked,interval:$('interval').value},offers},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ofertas-vip-fila.json';a.click();URL.revokeObjectURL(a.href);};
+render();
+</script>
+</body></html>
