@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101114">
-<title>OFERTAS VIP | Central de ofertas</title>
+<title>OFERTAS VIP | Central de ofertas 2.4</title>
 <style>
 :root{
  --bg:#0d0e11;--panel:#15171b;--panel2:#1b1e23;--panel3:#22262c;--line:#2a2e35;
@@ -31,11 +31,51 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;
 .quick-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(250px,.8fr);gap:15px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:540px}th{text-align:left;color:#858a93;font-size:9px;letter-spacing:1px;text-transform:uppercase;font-weight:700;padding:10px 12px;border-bottom:1px solid var(--line)}td{padding:13px 12px;border-bottom:1px solid rgba(42,46,53,.8);font-size:11px;color:#d7d8d9}tbody tr:last-child td{border-bottom:0}.product-cell{display:flex;align-items:center;gap:9px;min-width:180px}.product-thumb{width:32px;height:32px;flex:0 0 32px;border-radius:9px;background:linear-gradient(135deg,#312a1d,#211e19);display:grid;place-items:center;color:var(--gold2)}.product-thumb svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.7}.product-name{font-weight:650;color:#f0efeb;max-width:230px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.product-store{font-size:9px;color:var(--muted);margin-top:2px}.platform-tag,.status-tag{font-size:9px;border-radius:99px;padding:4px 7px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}.platform-tag{background:#28251e;color:#e1c37e}.platform-tag.ml{background:#202936;color:#a5c5ea}.status-tag.pending{background:rgba(211,173,91,.12);color:var(--gold2)}.status-tag.copied{background:var(--blue-bg);color:#a8c5e8}.status-tag.published{background:var(--green-bg);color:#8fd2aa}.row-actions{display:flex;gap:5px;white-space:nowrap}.text-link{color:var(--gold2);background:none;border:0;padding:4px;font-size:10px}.text-link:hover{text-decoration:underline}
 .side-stack{display:grid;gap:15px}.guide-list{display:grid;gap:13px}.guide-item{display:flex;gap:10px;align-items:flex-start}.guide-num{width:23px;height:23px;border:1px solid rgba(211,173,91,.35);background:var(--gold-soft);color:var(--gold2);border-radius:8px;display:grid;place-items:center;flex:0 0 23px;font-size:10px;font-weight:800}.guide-item b{display:block;font-size:11px}.guide-item span{display:block;font-size:10px;color:var(--muted);margin-top:3px}.integration-note{background:rgba(136,171,214,.07);border:1px solid rgba(136,171,214,.17);border-radius:11px;padding:12px;color:#b9cce3;font-size:10px;line-height:1.55}
 .toolbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-bottom:15px}.searchbox{position:relative;flex:1;min-width:190px}.searchbox svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;stroke:#858b94;fill:none;stroke-width:1.8}.searchbox input{padding-left:34px}.field, input,select,textarea{background:#101216;border:1px solid #353a42;border-radius:9px;color:var(--text);padding:10px 11px;outline:none}.field:focus,input:focus,select:focus,textarea:focus{border-color:rgba(211,173,91,.72);box-shadow:0 0 0 3px rgba(211,173,91,.08)}input::placeholder,textarea::placeholder{color:#666c75}select{cursor:pointer}.filter-select{min-width:140px;font-size:11px}.empty-state{padding:37px 15px;text-align:center;color:var(--muted)}.empty-icon{width:48px;height:48px;border:1px solid rgba(211,173,91,.24);border-radius:15px;background:var(--gold-soft);color:var(--gold2);display:grid;place-items:center;margin:0 auto 12px}.empty-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6}.empty-state b{display:block;color:#e5e4df;font-size:12px}.empty-state span{display:block;font-size:10px;margin-top:5px}
-.reports-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(270px,.8fr);gap:15px}.report-stat-list{display:grid;gap:0}.report-stat{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:11px}.report-stat:last-child{border:0}.report-stat span{color:var(--muted)}.report-stat b{font-size:15px}.settings-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.85fr);gap:15px}.setting-row{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:14px 0;border-bottom:1px solid var(--line)}.setting-row:last-child{border:0}.setting-copy b{font-size:11px;display:block}.setting-copy span{font-size:10px;color:var(--muted);display:block;margin-top:3px}.switch{position:relative;width:40px;height:22px;flex:0 0 40px}.switch input{opacity:0;width:0;height:0}.slider{position:absolute;inset:0;border-radius:99px;background:#3a3e45;transition:.2s;cursor:pointer}.slider:before{content:"";position:absolute;width:16px;height:16px;left:3px;top:3px;border-radius:50%;background:#c5c8cb;transition:.2s}.switch input:checked+.slider{background:#8d713a}.switch input:checked+.slider:before{transform:translateX(18px);background:#fff1c9}
+.reports-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(270px,.8fr);gap:15px}.report-stat-list{display:grid;gap:0}.report-stat{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:11px}.report-stat:last-child{border:0}.report-stat span{color:var(--muted)}.report-stat b{font-size:15px}.settings-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.85fr);gap:15px}.channel-config{margin-top:15px}.channel-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.channel-field{display:grid;gap:7px}.channel-field label{font-size:10px;color:#c2c5cb;font-weight:700}.channel-field input,.channel-field textarea{width:100%;font-size:12px}.channel-field textarea{min-height:190px;resize:vertical;line-height:1.6}.template-help{font-size:10px;color:var(--muted);line-height:1.7;margin-top:8px}.template-preview{margin-top:12px;padding:13px;border:1px dashed #45403a;border-radius:11px;background:#111318;color:#e8e4da;font-size:11px;white-space:pre-wrap;overflow-wrap:anywhere;min-height:90px}.channel-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.channel-note{margin-top:12px;background:rgba(211,173,91,.07);border:1px solid rgba(211,173,91,.2);border-radius:10px;padding:11px;color:#d9c69b;font-size:10px;line-height:1.55}.setting-row{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:14px 0;border-bottom:1px solid var(--line)}.setting-row:last-child{border:0}.setting-copy b{font-size:11px;display:block}.setting-copy span{font-size:10px;color:var(--muted);display:block;margin-top:3px}.switch{position:relative;width:40px;height:22px;flex:0 0 40px}.switch input{opacity:0;width:0;height:0}.slider{position:absolute;inset:0;border-radius:99px;background:#3a3e45;transition:.2s;cursor:pointer}.slider:before{content:"";position:absolute;width:16px;height:16px;left:3px;top:3px;border-radius:50%;background:#c5c8cb;transition:.2s}.switch input:checked+.slider{background:#8d713a}.switch input:checked+.slider:before{transform:translateX(18px);background:#fff1c9}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form-group{display:grid;gap:6px}.form-group.full{grid-column:1/-1}.form-group label{font-size:10px;color:#c2c5cb;font-weight:650}.form-group input,.form-group select,.form-group textarea{width:100%;font-size:12px}.form-group textarea{min-height:85px;resize:vertical}.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(5px);z-index:50;display:none;align-items:center;justify-content:center;padding:17px}.modal-backdrop.open{display:flex}.modal{width:min(580px,100%);max-height:92vh;overflow:auto;background:#191b20;border:1px solid #3a3e45;border-radius:18px;box-shadow:0 25px 80px rgba(0,0,0,.6)}.modal-head{display:flex;justify-content:space-between;align-items:center;padding:19px 21px;border-bottom:1px solid var(--line)}.modal-head h3{font-size:14px;margin:0}.modal-body{padding:20px}.modal-foot{display:flex;justify-content:flex-end;gap:8px;padding:14px 20px;border-top:1px solid var(--line)}.toast{position:fixed;bottom:22px;right:22px;z-index:80;background:#20251f;border:1px solid rgba(120,198,154,.3);color:#c7eed4;border-radius:11px;padding:11px 15px;font-size:11px;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);pointer-events:none;transition:.22s}.toast.show{opacity:1;transform:none}.mobile-menu{display:none}
 .disclaimer{font-size:10px;color:#8c929b;line-height:1.6;margin-top:13px}.gold-line{height:1px;background:linear-gradient(90deg,rgba(211,173,91,.45),transparent);margin:15px 0}
 @media(max-width:1050px){.app{grid-template-columns:218px minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-grid,.quick-grid,.reports-grid,.settings-grid{grid-template-columns:1fr}}
-@media(max-width:700px){.app{display:block}.sidebar{position:fixed;left:-270px;width:252px;transition:left .22s;box-shadow:var(--shadow)}.sidebar.open{left:0}.mobile-menu{display:grid}.topbar{height:64px;padding:0 15px}.content{padding:23px 14px 35px}.top-chip{display:none}.page-head{align-items:flex-start}.page-head .btn{width:100%}.stats{gap:9px}.stat{padding:14px}.stat-value{font-size:25px}.stat-top{font-size:10px}.platform-body{flex-wrap:wrap;justify-content:center;padding:8px 0}.platform-list{min-width:100%;grid-template-columns:1fr 1fr}.form-grid{grid-template-columns:1fr}.form-group.full{grid-column:auto}.toolbar>*{width:100%}.filter-select{width:100%}.searchbox{width:100%}.panel-pad{padding:15px}}
+@media(max-width:700px){.channel-grid{grid-template-columns:1fr}.app{display:block}.sidebar{position:fixed;left:-270px;width:252px;transition:left .22s;box-shadow:var(--shadow)}.sidebar.open{left:0}.mobile-menu{display:grid}.topbar{height:64px;padding:0 15px}.content{padding:23px 14px 35px}.top-chip{display:none}.page-head{align-items:flex-start}.page-head .btn{width:100%}.stats{gap:9px}.stat{padding:14px}.stat-value{font-size:25px}.stat-top{font-size:10px}.platform-body{flex-wrap:wrap;justify-content:center;padding:8px 0}.platform-list{min-width:100%;grid-template-columns:1fr 1fr}.form-grid{grid-template-columns:1fr}.form-group.full{grid-column:auto}.toolbar>*{width:100%}.filter-select{width:100%}.searchbox{width:100%}.panel-pad{padding:15px}}
+
+/* Pesquisa em lote — extensão 2.2 */
+.batch-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:15px;margin-bottom:15px}
+.batch-textarea{width:100%;min-height:145px;resize:vertical;background:#111318;border:1px solid #343941;border-radius:11px;color:var(--text);padding:13px;font:12px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;outline:none}
+.batch-textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(211,173,91,.09)}
+.batch-hint{font-size:10px;color:var(--muted);line-height:1.6;margin:10px 0 13px}
+.batch-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.batch-search-list{display:grid;gap:9px;margin-top:15px}
+.batch-search-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:#14161a;min-width:0}
+.batch-search-item b{font-size:11px;display:block;overflow-wrap:anywhere}
+.batch-search-item span{font-size:9px;color:var(--muted);display:block;margin-top:3px}
+.batch-search-item a{font-size:10px;color:var(--gold2);white-space:nowrap;font-weight:750}
+.batch-alert{border:1px solid rgba(211,173,91,.28);background:rgba(211,173,91,.075);border-radius:12px;padding:13px 14px;color:#dfd1ad;font-size:11px;line-height:1.65;margin-top:14px}
+.batch-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:15px}
+.batch-metric{padding:13px;border:1px solid var(--line);border-radius:12px;background:#15171b}
+.batch-metric b{font-size:20px;display:block;color:var(--gold2)}.batch-metric span{font-size:9px;color:var(--muted)}
+
+/* Importar link — experiência guiada 2.3 */
+.quick-import-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:15px}
+.quick-buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.quick-status{margin-top:13px;padding:12px 13px;border-radius:10px;background:rgba(136,171,214,.08);border:1px solid rgba(136,171,214,.2);color:#b9cce3;font-size:11px;line-height:1.6}
+.quick-status.good{background:rgba(120,198,154,.08);border-color:rgba(120,198,154,.24);color:#a9dfbd}
+.quick-status.warn{background:rgba(211,173,91,.08);border-color:rgba(211,173,91,.24);color:#e5d2a6}
+.quick-status.error{background:rgba(225,138,131,.08);border-color:rgba(225,138,131,.24);color:#e9aaa4}
+.quick-edit-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:15px}
+.quick-edit-grid .full{grid-column:1/-1}
+.quick-edit-grid input,.quick-edit-grid textarea{width:100%;font-size:12px}
+.quick-edit-grid textarea{min-height:74px;resize:vertical}
+.quick-product-card{display:flex;align-items:center;gap:13px;margin-top:13px;padding:12px;border:1px solid rgba(211,173,91,.24);border-radius:12px;background:rgba(211,173,91,.055)}
+.quick-product-card[hidden]{display:none}.quick-product-card img{width:68px;height:68px;object-fit:contain;border-radius:9px;background:#fff;padding:4px}.quick-product-card b{display:block;font-size:12px;color:#f2eee4}.quick-product-card span{display:block;font-size:12px;color:var(--gold2);margin-top:5px;font-weight:700}
+.quick-channel-state{margin-top:12px;font-size:10px;color:var(--green);overflow-wrap:anywhere}
+
+.quick-footnote{font-size:10px;color:var(--muted);line-height:1.65;margin:12px 0 0}
+.quick-channel-state{font-size:10px;color:var(--muted);margin-top:12px}
+@media(max-width:900px){.quick-import-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.quick-edit-grid{grid-template-columns:1fr}.quick-edit-grid .full{grid-column:auto}.quick-buttons>*{flex:1 1 100%;justify-content:center}}
+
+@media(max-width:900px){.batch-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.batch-metrics{grid-template-columns:1fr 1fr}.batch-search-item{align-items:flex-start;flex-direction:column}.batch-search-item a{white-space:normal}}
+
 </style>
 </head>
 <body>
@@ -46,6 +86,8 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;
   <nav class="nav">
     <button class="nav-btn active" data-page="dashboard"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="8" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="15" width="7" height="6" rx="1.5"/></svg>Visão geral</button>
     <button class="nav-btn" data-page="offers"><svg viewBox="0 0 24 24"><path d="M20.5 13.5 12 22l-9-9V3h10l7.5 7.5a2.1 2.1 0 0 1 0 3Z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg>Minhas ofertas</button>
+    <button class="nav-btn" data-page="quick"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1 0l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1"/><path d="M14 11a5 5 0 0 0-7.1 0l-2 2A5 5 0 0 0 12 20.1l1.1-1.1"/></svg>Importar link</button>
+    <button class="nav-btn" data-page="batch"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M8 11h6M11 8v6"/></svg>Pesquisa em lote</button>
     <button class="nav-btn" data-page="reports"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h17"/><path d="m7 15 4-4 3 2 6-7"/><path d="M17 6h3v3"/></svg>Relatórios</button>
     <button class="nav-btn" data-page="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.6a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.6-1.4-2.4 1.4-1.1a7 7 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.6a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.6 1.4 2.4-1.4 1.1a7 7 0 0 1 0 2Z" transform="translate(-1 -1) scale(1.08)"/></svg>Configurações</button>
   </nav>
@@ -75,9 +117,48 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;
       <div class="quick-grid">
         <div class="panel panel-pad"><div class="panel-head"><div><h2 class="panel-title">Ofertas recentes</h2><div class="panel-sub">Seus últimos produtos cadastrados</div></div><button class="btn btn-quiet btn-sm" data-goto="offers">Ver todas <span>→</span></button></div><div class="table-wrap" id="recentTable"></div></div>
         <div class="side-stack">
-          <div class="panel panel-pad"><div class="panel-head"><div><h2 class="panel-title">Fluxo de divulgação</h2><div class="panel-sub">Como usar o painel hoje</div></div></div><div class="guide-list"><div class="guide-item"><div class="guide-num">1</div><div><b>Cadastre a oferta</b><span>Informe o produto, a loja e seu link de afiliada.</span></div></div><div class="guide-item"><div class="guide-num">2</div><div><b>Copie o anúncio</b><span>O painel monta o texto com os dados informados.</span></div></div><div class="guide-item"><div class="guide-num">3</div><div><b>Compartilhe no canal</b><span>Cole o texto no seu Canal do WhatsApp e marque como enviado.</span></div></div></div></div>
+          <div class="panel panel-pad"><div class="panel-head"><div><h2 class="panel-title">Fluxo de divulgação</h2><div class="panel-sub">Como usar o painel hoje</div></div></div><div class="guide-list"><div class="guide-item"><div class="guide-num">1</div><div><b>Cadastre a oferta</b><span>Informe o produto, a loja e seu link de afiliada.</span></div></div><div class="guide-item"><div class="guide-num">2</div><div><b>Copie o anúncio</b><span>O painel monta o texto com os dados informados.</span></div></div><div class="guide-item"><div class="guide-num">3</div><div><b>Publique em um canal permitido</b><span>Confira as regras do programa de afiliados para o destino antes de divulgar o link.</span></div></div></div></div>
           <div class="integration-note"><b>Sobre a automação</b><br>O painel organiza e prepara os anúncios. Busca automática de produtos e publicação direta no Canal do WhatsApp ainda não estão conectadas nesta versão.</div>
         </div>
+      </div>
+    </section>
+    <section class="page" id="page-quick">
+      <div class="page-head"><div><div class="eyebrow">Fluxo rápido de divulgação</div><h1 class="page-title">Link → oferta pronta</h1><p class="page-desc">Cole o link do produto para consultar os dados disponíveis, gerar o texto e preparar a publicação.</p></div><span class="status-tag pending">Importação assistida</span></div>
+      <div class="quick-import-grid">
+        <div class="panel panel-pad">
+          <div class="panel-head"><div><h2 class="panel-title">1. Cole o link do produto</h2><div class="panel-sub">Para manter a comissão, prefira seu link de afiliada. A consulta de dados depende do acesso permitido pela loja.</div></div><span class="platform-tag">Produto</span></div>
+          <label class="form-group"><span>Link do produto ou link de afiliada</span><input id="quickProductUrl" type="url" placeholder="Cole aqui o link completo do produto..." autocomplete="url"></label>
+          <div class="quick-buttons"><button class="btn btn-primary" id="lookupProduct">Buscar dados e montar oferta</button><button class="btn btn-secondary" id="clearQuickProduct">Limpar</button></div>
+          <div id="quickLookupStatus" class="quick-status" role="status">Mercado Livre: a consulta tenta usar o código MLB do link. Shopee: a leitura automática depende da Open API de afiliados autorizada na sua conta.</div>
+          <div class="quick-product-card" id="quickProductCard" hidden>
+            <img id="quickProductImage" alt="Imagem do produto" hidden>
+            <div><b id="quickCardName">Produto</b><span id="quickCardPrice">Preço a confirmar</span></div>
+          </div>
+          <div class="quick-edit-grid">
+            <label class="form-group"><span>Nome do produto</span><input id="quickName" placeholder="Será preenchido quando disponível"></label>
+            <label class="form-group"><span>Preço atual</span><input id="quickPrice" placeholder="Ex.: R$ 89,90"></label>
+            <label class="form-group full"><span>Descrição / benefício confirmado (opcional)</span><textarea id="quickDescription" placeholder="Informação conferida na página do produto"></textarea></label>
+          </div>
+          <div class="quick-buttons"><button class="btn btn-primary" id="quickAddOffer">Adicionar à fila</button><a class="btn btn-secondary" id="openQuickProduct" href="#" target="_blank" rel="noopener noreferrer" style="display:none">Abrir produto ↗</a></div>
+          <p class="quick-footnote">O painel não inventa preço, desconto, imagem ou características. Se a consulta da loja estiver bloqueada ou exigir autenticação, os campos precisam ser conferidos antes de publicar.</p>
+        </div>
+        <div class="panel panel-pad">
+          <div class="panel-head"><div><h2 class="panel-title">2. Configure o destino</h2><div class="panel-sub">Cole uma vez o link de convite do seu canal.</div></div><span class="platform-tag">WhatsApp</span></div>
+          <label class="form-group"><span>Link do seu Canal do WhatsApp</span><input id="quickChannelUrl" type="url" placeholder="https://whatsapp.com/channel/..." autocomplete="url"></label>
+          <div class="quick-buttons"><button class="btn btn-primary" id="saveQuickChannel">Salvar link do canal</button><button class="btn btn-secondary" id="openQuickChannel">Abrir canal</button></div>
+          <div class="quick-channel-state" id="quickChannelState">Nenhum canal configurado neste navegador.</div>
+          <div class="channel-note">Este endereço é salvo neste navegador. O painel pode abrir o canal e copiar o anúncio. A API oficial do WhatsApp Business não oferece um endpoint público para publicar diretamente em Canais; por isso, a última ação de enviar precisa ser feita no próprio WhatsApp.</div>
+        </div>
+      </div>
+      <div class="panel panel-pad" style="margin-top:15px">
+        <div class="panel-head"><div><h2 class="panel-title">3. Texto que acompanha cada oferta</h2><div class="panel-sub">Personalize uma vez. O sistema troca os campos pelo nome, preço, descrição e link do produto.</div></div><span class="status-tag pending">Modelo automático</span></div>
+        <label class="form-group"><span>Modelo da mensagem</span><textarea id="quickTemplateInput" style="min-height:150px;width:100%;font-size:12px;line-height:1.6" spellcheck="true"></textarea></label>
+        <div class="template-help">Campos disponíveis: <b>{produto}</b>, <b>{preco}</b>, <b>{descricao}</b>, <b>{link}</b> e <b>{loja}</b>.</div>
+        <div class="quick-buttons"><button class="btn btn-primary" id="saveQuickTemplate">Salvar texto padrão</button><button class="btn btn-secondary" id="resetQuickTemplate">Restaurar modelo</button></div>
+        <div class="panel-sub" style="margin-top:18px">Prévia do anúncio</div>
+        <div class="template-preview" id="quickMessagePreview">Cole um link e carregue os dados do produto para montar a prévia do anúncio.</div>
+        <div class="quick-buttons" style="margin-top:13px"><button class="btn btn-primary" id="copyOpenQuickChannel">Copiar anúncio e abrir canal para publicar</button><button class="btn btn-secondary" id="goMessageSettings">Editar configurações gerais</button></div>
+        <p class="quick-footnote">A mensagem será copiada e o canal será aberto. Você ainda precisa colar e tocar em Enviar no WhatsApp. O site não confirma nem simula uma publicação automática.</p>
       </div>
     </section>
     <section class="page" id="page-offers">
@@ -85,6 +166,33 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;
       <div class="toolbar"><div class="searchbox"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="offerSearch" placeholder="Buscar produto ou link..."></div><select class="filter-select" id="storeFilter"><option value="all">Todas as lojas</option><option value="Shopee">Shopee</option><option value="Mercado Livre">Mercado Livre</option></select><select class="filter-select" id="statusFilter"><option value="all">Todos os status</option><option value="pending">Na fila</option><option value="copied">Copiada</option><option value="published">Marcada como enviada</option></select></div>
       <div class="panel"><div class="table-wrap" id="allOffersTable"></div></div>
       <p class="disclaimer">Dica: use apenas informações e preços confirmados na página do produto. O status “Marcada como enviada” é um controle manual, não uma confirmação automática do WhatsApp.</p>
+    </section>
+    <section class="page" id="page-batch">
+      <div class="page-head"><div><div class="eyebrow">Descoberta e organização</div><h1 class="page-title">Pesquisa em lote</h1><p class="page-desc">Monte várias pesquisas de uma vez e importe vários links para sua fila sem cadastrar produto por produto.</p></div><a class="btn btn-secondary" href="https://www.mercadolivre.com.br/l/afiliados-portal-do-afiliado" target="_blank" rel="noopener noreferrer">Abrir Portal de Afiliados ↗</a></div>
+      <div class="batch-metrics"><div class="batch-metric"><b id="batchOfferCount">0</b><span>Ofertas do Mercado Livre na fila</span></div><div class="batch-metric"><b id="batchPendingCount">0</b><span>Aguardando preparação</span></div><div class="batch-metric"><b id="batchSearchCount">0</b><span>Termos nesta pesquisa</span></div></div>
+      <div class="batch-grid">
+        <div class="panel panel-pad">
+          <div class="panel-head"><div><h2 class="panel-title">1. Pesquisar vários termos</h2><div class="panel-sub">Digite uma palavra-chave por linha. O painel monta as buscas no Mercado Livre.</div></div><span class="platform-tag ml">Mercado Livre</span></div>
+          <label class="form-group"><span style="font-size:10px;color:#c2c5cb;font-weight:650">Palavras-chave (uma por linha)</span><textarea id="batchKeywords" class="batch-textarea" placeholder="Ex.:\nair fryer\nfone bluetooth\nescova secadora\nsmartwatch"></textarea></label>
+          <div class="batch-actions"><button class="btn btn-primary" id="buildSearches">Montar pesquisas</button><button class="btn btn-secondary" id="clearSearches">Limpar</button></div>
+          <div id="batchSearchLinks" class="batch-search-list"><p class="batch-hint">As pesquisas aparecerão aqui. Cada botão abre a página de resultados do próprio Mercado Livre.</p></div>
+          <div class="batch-alert"><b>Como funciona:</b> esta etapa cria links de pesquisa em lote para você explorar os resultados. Ela não raspa nem importa anúncios automaticamente; a busca de anúncios via API exige acesso autenticado e pode sofrer restrições de política da plataforma.</div>
+        </div>
+        <div class="panel panel-pad">
+          <div class="panel-head"><div><h2 class="panel-title">2. Importar vários links de afiliada</h2><div class="panel-sub">Cole uma lista inteira de uma vez, em vez de abrir o cadastro individual.</div></div><span class="status-tag pending">Importação em lote</span></div>
+          <label class="form-group"><span style="font-size:10px;color:#c2c5cb;font-weight:650">Uma oferta por linha</span><textarea id="batchImportInput" class="batch-textarea" placeholder="Formato recomendado:\nNome do produto | Preço | Link de afiliada | Descrição opcional\n\nTambém aceita apenas um link por linha."></textarea></label>
+          <p class="batch-hint">Exemplo: Fone Bluetooth | R$ 59,90 | https://...seu-link-afiliado... | Estojo e carregamento USB-C. Se colar apenas links, o painel cria nomes provisórios que você pode editar depois.</p>
+          <div class="batch-actions"><button class="btn btn-primary" id="importBatch">Importar ofertas</button><button class="btn btn-secondary" id="clearBatchInput">Limpar campo</button></div>
+          <div id="batchImportResult" class="batch-hint" aria-live="polite"></div>
+          <div class="batch-alert"><b>Links de afiliada:</b> gere os links no Portal de Afiliados oficial. Se sua conta mostrar o Gerador de links em massa, use-o para vários endereços e depois cole aqui o resultado. Não cole senhas, cookies ou tokens.</div>
+        </div>
+      </div>
+      <div class="panel panel-pad">
+        <div class="panel-head"><div><h2 class="panel-title">3. Preparar anúncios da fila em lote</h2><div class="panel-sub">Gera textos apenas com os dados já cadastrados; não inventa desconto, preço ou benefício.</div></div><span class="top-chip">Mercado Livre</span></div>
+        <div class="batch-actions"><button class="btn btn-primary" id="copyBatchAds">Copiar anúncios pendentes do Mercado Livre</button><button class="btn btn-secondary" id="copyBatchAndOpenChannel">Copiar fila e abrir meu canal</button><button class="btn btn-secondary" id="exportBatchCsv">Exportar ofertas do Mercado Livre (.csv)</button></div>
+        <p class="batch-hint" id="batchAdHint">Os textos serão separados por linha divisória para facilitar a revisão e a colagem. A publicação no WhatsApp continua manual nesta versão.</p>
+      </div>
+      <div class="batch-alert"><b>Limites desta versão:</b> não existe uma conexão oficial de afiliados do Mercado Livre ativada no OFERTAS VIP. A pesquisa é aberta no próprio site; os links de afiliada precisam ser gerados no portal e importados aqui. O sistema também não publica diretamente em Canais do WhatsApp. A página pública do Mercado Livre lista Facebook, Instagram, X, YouTube, TikTok e sites/blogs, mas não lista WhatsApp; confira as condições exibidas na sua conta antes de divulgar links por esse canal.</div>
     </section>
     <section class="page" id="page-reports">
       <div class="page-head"><div><div class="eyebrow">Acompanhe sua operação</div><h1 class="page-title">Relatórios</h1><p class="page-desc">Indicadores calculados a partir das ofertas que você cadastrou.</p></div><button class="btn btn-secondary" id="exportReport"><svg viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 17v3h16v-3"/></svg> Exportar dados</button></div>
@@ -101,6 +209,26 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;
         <div class="setting-row"><div class="setting-copy"><b>Desejo usar publicação automática</b><span>Salva sua preferência; não inicia envios nesta versão.</span></div><label class="switch"><input type="checkbox" id="settingAuto"><span class="slider"></span></label></div>
         <div class="integration-note" style="margin-top:16px"><b>Estado das integrações</b><br>Shopee: API ainda não conectada. Mercado Livre: API ainda não conectada. WhatsApp Canal: publicação direta não conectada. Nenhum envio é feito automaticamente.</div>
       </div><div class="panel panel-pad"><div class="panel-head"><div><h2 class="panel-title">Backup e armazenamento</h2><div class="panel-sub">Proteja seus cadastros</div></div></div><p class="page-desc" style="font-size:11px;margin:0 0 15px">As ofertas ficam salvas no armazenamento deste navegador. Para acessar em outro computador, transfira um backup e importe-o lá.</p><button class="btn btn-primary" style="width:100%;margin-bottom:9px" id="backupBtn"><svg viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 17v3h16v-3"/></svg> Baixar backup das ofertas</button><label class="btn btn-secondary" style="width:100%;cursor:pointer"><svg viewBox="0 0 24 24"><path d="M12 21V9m-4 4 4-4 4 4M4 7V4h16v3"/></svg> Importar backup JSON<input type="file" id="importFile" accept="application/json,.json" hidden></label><div class="gold-line"></div><button class="btn btn-danger" style="width:100%" id="clearAll">Apagar todas as ofertas</button><p class="disclaimer">A exclusão é permanente neste navegador. Faça backup antes de limpar.</p></div></div>
+      <div class="panel panel-pad channel-config">
+        <div class="panel-head"><div><h2 class="panel-title">Canal do WhatsApp e texto das ofertas</h2><div class="panel-sub">Configure o destino para abrir rapidamente e personalize a mensagem que acompanha cada produto.</div></div><span class="platform-tag">Divulgação</span></div>
+        <div class="channel-grid">
+          <div class="channel-field">
+            <label for="channelUrl">Link de convite do seu Canal do WhatsApp</label>
+            <input id="channelUrl" type="url" placeholder="https://whatsapp.com/channel/…" autocomplete="url">
+            <div class="template-help">Cole o link de convite do seu próprio canal. Ele fica salvo somente neste navegador.</div>
+            <div class="channel-actions"><button class="btn btn-primary" id="saveChannelLink">Salvar link do canal</button><button class="btn btn-secondary" id="openChannel" type="button">Abrir meu canal</button></div>
+            <div class="channel-note">O painel pode abrir seu canal e preparar/copiar o texto. A publicação dentro de Canais do WhatsApp ainda precisa ser feita por você; esta página não envia posts automaticamente.</div>
+          </div>
+          <div class="channel-field">
+            <label for="messageTemplate">Texto padrão que acompanha cada oferta</label>
+            <textarea id="messageTemplate" spellcheck="true"></textarea>
+            <div class="template-help">Campos automáticos: <b>{produto}</b>, <b>{preco}</b>, <b>{descricao}</b>, <b>{link}</b> e <b>{loja}</b>. O painel substitui esses campos pelos dados de cada oferta.</div>
+            <div class="channel-actions"><button class="btn btn-primary" id="saveMessageTemplate">Salvar texto padrão</button><button class="btn btn-secondary" id="resetMessageTemplate" type="button">Restaurar modelo</button></div>
+          </div>
+        </div>
+        <div class="panel-sub" style="margin-top:17px">Prévia da mensagem</div>
+        <div class="template-preview" id="messagePreview" aria-live="polite"></div>
+      </div>
     </section>
   </div>
 </main>
@@ -110,10 +238,11 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;
 <script>
 (()=>{
 const $=id=>document.getElementById(id);
-const KEYS={offers:'ov_offers',shopee:'ov_shopee',ml:'ov_ml',auto:'ov_auto',interval:'ov_interval'};
+const KEYS={offers:'ov_offers',shopee:'ov_shopee',ml:'ov_ml',auto:'ov_auto',interval:'ov_interval',channelUrl:'ov_channel_url',messageTemplate:'ov_message_template'};
+const DEFAULT_MESSAGE_TEMPLATE='🔥 *OFERTA DO DIA!*\n\n✨ *{produto}*\n💰 *{preco}*\n{descricao}\n\n🛍️ *Garanta o seu aqui:*\n{link}\n\n🏷️ _{loja}_\n\n⚠️ _Preço e disponibilidade podem mudar. Confira no site._';
 let offers=[];try{offers=JSON.parse(localStorage.getItem(KEYS.offers)||'[]');if(!Array.isArray(offers))offers=[];}catch{offers=[];}
 offers=offers.map(o=>({...o,status:o.status||'pending',createdAt:o.createdAt||new Date().toISOString()}));
-const setting={shopee:localStorage.getItem(KEYS.shopee)!=='false',ml:localStorage.getItem(KEYS.ml)!=='false',auto:localStorage.getItem(KEYS.auto)==='true',interval:localStorage.getItem(KEYS.interval)||'30'};
+const setting={shopee:localStorage.getItem(KEYS.shopee)!=='false',ml:localStorage.getItem(KEYS.ml)!=='false',auto:localStorage.getItem(KEYS.auto)==='true',interval:localStorage.getItem(KEYS.interval)||'30',channelUrl:localStorage.getItem(KEYS.channelUrl)||'',messageTemplate:localStorage.getItem(KEYS.messageTemplate)||DEFAULT_MESSAGE_TEMPLATE};
 let toastTimer;
 function save(){localStorage.setItem(KEYS.offers,JSON.stringify(offers));}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
@@ -124,7 +253,7 @@ function statusLabel(s){return s==='published'?'Marcada como enviada':s==='copie
 function statusClass(s){return s==='published'?'published':s==='copied'?'copied':'pending';}
 function productIcon(){return '<svg viewBox="0 0 24 24"><path d="M4 8h16l-1.5 12h-13L4 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>';}
 function rows(data,limit){if(!data.length)return '<div class="empty-state"><div class="empty-icon">'+productIcon()+'</div><b>Nenhuma oferta por aqui ainda</b><span>Cadastre seu primeiro produto para começar.</span><button class="btn btn-primary btn-sm" style="margin-top:13px" onclick="window.ovNewOffer()">＋ Cadastrar oferta</button></div>';
-return '<table><thead><tr><th>Produto</th><th>Plataforma</th><th>Preço</th><th>Status</th><th>Data</th><th>Ações</th></tr></thead><tbody>'+data.slice(0,limit||data.length).map(o=>{let i=offers.indexOf(o);return `<tr><td><div class="product-cell"><div class="product-thumb">${productIcon()}</div><div><div class="product-name" title="${esc(o.name)}">${esc(o.name)}</div><div class="product-store">${esc(o.description||'Oferta de afiliado').slice(0,48)}</div></div></div></td><td><span class="platform-tag ${o.store==='Mercado Livre'?'ml':''}">${esc(o.store||'Loja')}</span></td><td>${esc(o.price||'—')}</td><td><span class="status-tag ${statusClass(o.status)}">${statusLabel(o.status)}</span></td><td>${fmtDate(o.createdAt)}</td><td><div class="row-actions"><button class="text-link" onclick="window.ovCopy(${i})">Copiar</button><button class="text-link" onclick="window.ovOpen(${i})">Abrir</button></div></td></tr>`;}).join('')+'</tbody></table>';}
+return '<table><thead><tr><th>Produto</th><th>Plataforma</th><th>Preço</th><th>Status</th><th>Data</th><th>Ações</th></tr></thead><tbody>'+data.slice(0,limit||data.length).map(o=>{let i=offers.indexOf(o);return `<tr><td><div class="product-cell"><div class="product-thumb">${productIcon()}</div><div><div class="product-name" title="${esc(o.name)}">${esc(o.name)}</div><div class="product-store">${esc(o.description||'Oferta de afiliado').slice(0,48)}</div></div></div></td><td><span class="platform-tag ${o.store==='Mercado Livre'?'ml':''}">${esc(o.store||'Loja')}</span></td><td>${esc(o.price||'—')}</td><td><span class="status-tag ${statusClass(o.status)}">${statusLabel(o.status)}</span></td><td>${fmtDate(o.createdAt)}</td><td><div class="row-actions"><button class="text-link" onclick="window.ovCopy(${i})">Copiar</button><button class="text-link" onclick="window.ovCopyToChannel(${i})">Copiar + canal</button><button class="text-link" onclick="window.ovOpen(${i})">Produto</button></div></td></tr>`;}).join('')+'</tbody></table>';}
 function dateKeys(){let arr=[];const now=new Date();for(let i=6;i>=0;i--){let d=new Date(now);d.setDate(now.getDate()-i);arr.push(d);}return arr;}
 function chartSvg(){const days=dateKeys();const vals=days.map(d=>offers.filter(o=>{let x=new Date(o.createdAt);return !isNaN(x)&&x.toDateString()===d.toDateString()}).length);const max=Math.max(3,...vals);const W=640,H=210,L=34,R=14,T=14,B=31,innerW=W-L-R,innerH=H-T-B;const pts=vals.map((v,i)=>({x:L+(innerW/(vals.length-1))*i,y:T+innerH-(v/max)*innerH}));let grid='';for(let k=0;k<=3;k++){let y=T+(innerH/3)*k;grid+=`<line x1="${L}" y1="${y}" x2="${W-R}" y2="${y}" stroke="#30343b" stroke-dasharray="3 5"/><text x="${L-10}" y="${y+3}" fill="#737983" text-anchor="end" font-size="9">${Math.round(max-(max/3)*k)}</text>`;}let line=pts.map(p=>`${p.x},${p.y}`).join(' ');let area=`${L},${T+innerH} ${line} ${W-R},${T+innerH}`;let dots=pts.map((p,i)=>`<circle cx="${p.x}" cy="${p.y}" r="4" fill="#e8c778" stroke="#191b20" stroke-width="2"><title>${vals[i]} oferta(s)</title></circle><text x="${p.x}" y="${H-8}" fill="#8e939b" text-anchor="middle" font-size="9">${days[i].toLocaleDateString('pt-BR',{weekday:'short'}).replace('.','')}</text>`).join('');return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de ofertas cadastradas nos últimos sete dias"><defs><linearGradient id="areaGold" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#d3ad5b" stop-opacity=".25"/><stop offset="100%" stop-color="#d3ad5b" stop-opacity="0"/></linearGradient></defs>${grid}<polygon points="${area}" fill="url(#areaGold)"/><polyline points="${line}" fill="none" stroke="#d3ad5b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>${dots}</svg>`;}
 function renderCharts(){let c=counts();$('activityChart').innerHTML=chartSvg();$('reportChart').innerHTML=chartSvg();let total=c.total||0,sh=c.shopee,ml=c.ml,circ=2*Math.PI*48,shLen=total?circ*sh/total:0,mlLen=total?circ*ml/total:0;$('platformDonut').innerHTML=`<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="none" stroke="#30343b" stroke-width="13"/>${total?`<circle cx="60" cy="60" r="48" fill="none" stroke="#d3ad5b" stroke-width="13" stroke-dasharray="${shLen} ${circ-shLen}" stroke-linecap="butt"/><circle cx="60" cy="60" r="48" fill="none" stroke="#88abd6" stroke-width="13" stroke-dasharray="${mlLen} ${circ-mlLen}" stroke-dashoffset="${-shLen}" stroke-linecap="butt"/>`:''}</svg><div class="donut-center"><b>${total}</b><span>ofertas</span></div>`;
@@ -133,15 +262,97 @@ $('reportStats').innerHTML=[['Total de ofertas',c.total],['Na fila',c.pending],[
 $('reportPlatformBars').innerHTML=[['Shopee',sh,''],['Mercado Livre',ml,'blue']].map(([n,v,cl])=>`<div style="margin:14px 0"><div class="platform-line"><span>${n}</span><b>${v} (${total?Math.round(v/total*100):0}%)</b></div><div class="progress ${cl}"><span style="width:${total?v/total*100:0}%"></span></div></div>`).join('');}
 function render(){let c=counts();$('statTotal').textContent=c.total;$('statPending').textContent=c.pending;$('statCopied').textContent=c.copied;$('statPublished').textContent=c.published;let latest=[...offers].sort((a,b)=>new Date(b.createdAt)-new Date(a.createdAt));$('recentTable').innerHTML=rows(latest,5);filterOffers();renderCharts();save();}
 function filterOffers(){let q=($('offerSearch').value||'').toLowerCase(),store=$('storeFilter').value,status=$('statusFilter').value;let data=[...offers].filter(o=>(!q||[o.name,o.link,o.description].join(' ').toLowerCase().includes(q))&&(store==='all'||o.store===store)&&(status==='all'||o.status===status)).sort((a,b)=>new Date(b.createdAt)-new Date(a.createdAt));$('allOffersTable').innerHTML=rows(data);}
-function makeCopy(o){return `✨ *${o.name}*\n${o.price?`💰 *${o.price}*\n`:''}${o.description?`${o.description}\n`:''}\n🛒 *Confira aqui:*\n${o.link}\n\n_${o.store==='Shopee'?'Oferta Shopee':'Oferta Mercado Livre'}_`;}
-window.ovCopy=async i=>{let o=offers[i];if(!o)return;let text=makeCopy(o);try{await navigator.clipboard.writeText(text);}catch{let ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}if(o.status==='pending')o.status='copied';render();toast('Anúncio copiado! Agora cole no seu Canal do WhatsApp.');};
+function makeCopy(o){const template=setting.messageTemplate||DEFAULT_MESSAGE_TEMPLATE;const values={produto:o.name||'Produto',preco:o.price||'Consulte o preço no link',descricao:o.description||'',link:o.link||'',loja:o.store||'Oferta'};return template.replace(/\{(produto|preco|descricao|link|loja)\}/g,(_,key)=>values[key]).replace(/\n[ \t]+/g,'\n').replace(/\n{3,}/g,'\n\n').trim();}
+function openSavedChannel(){const u=safeUrl(setting.channelUrl);if(!u){toast('Salve primeiro o link do seu Canal do WhatsApp nas Configurações.');return false;}if(!/whatsapp\.com$/i.test(u.hostname)){toast('Use o link oficial de convite do WhatsApp para seu canal.');return false;}window.open(u.href,'_blank','noopener,noreferrer');return true;}
+async function copyText(text){try{await navigator.clipboard.writeText(text);}catch{let ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}}
+function renderMessagePreview(){const sample=offers[0]||{name:'Fone Bluetooth',price:'R$ 59,90',description:'Exemplo de descrição conferida do produto.',link:'https://www.mercadolivre.com.br/',store:'Mercado Livre'};$('messagePreview').textContent=makeCopy(sample);}
+
+window.ovCopy=async i=>{let o=offers[i];if(!o)return;await copyText(makeCopy(o));if(o.status==='pending')o.status='copied';render();toast('Texto da oferta copiado. Agora cole no canal ou destino permitido.');};
+window.ovCopyToChannel=async i=>{let o=offers[i];if(!o)return;const u=safeUrl(setting.channelUrl);if(!u||!/whatsapp\.com$/i.test(u.hostname)){toast('Cadastre o link do seu canal em Configurações primeiro.');return;}window.open(u.href,'_blank','noopener,noreferrer');await copyText(makeCopy(o));if(o.status==='pending')o.status='copied';render();toast('Texto copiado e canal aberto. Cole a mensagem no canal para publicar.');};
 window.ovOpen=i=>{let o=offers[i];if(o?.link)window.open(o.link,'_blank','noopener,noreferrer');};
 window.ovNewOffer=()=>openModal();
 function openModal(){if(!$('settingShopee').checked&&!$('settingMl').checked)toast('Ative pelo menos uma loja nas configurações.');$('offerModal').classList.add('open');$('offerName').focus();}
 function closeModal(){$('offerModal').classList.remove('open');$('offerForm').reset();$('offerStore').value=$('settingShopee').checked?'Shopee':'Mercado Livre';}
-function navigate(page){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('crumbName').textContent=({dashboard:'Visão geral',offers:'Minhas ofertas',reports:'Relatórios',settings:'Configurações'})[page]||'Visão geral';$('sidebar').classList.remove('open');if(page==='offers')filterOffers();}
-function storeSettings(){setting.shopee=$('settingShopee').checked;setting.ml=$('settingMl').checked;setting.auto=$('settingAuto').checked;setting.interval=$('settingInterval').value;Object.entries(setting).forEach(([k,v])=>localStorage.setItem(KEYS[k],String(v)));}
-function downloadBackup(){let data={app:'OFERTAS VIP',version:2,exportedAt:new Date().toISOString(),settings:setting,offers};let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='backup-ofertas-vip.json';a.click();URL.revokeObjectURL(a.href);toast('Backup preparado para baixar.');}
+function navigate(page){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('crumbName').textContent=({dashboard:'Visão geral',offers:'Minhas ofertas',quick:'Importar link',batch:'Pesquisa em lote',reports:'Relatórios',settings:'Configurações'})[page]||'Visão geral';$('sidebar').classList.remove('open');if(page==='offers')filterOffers();}
+function storeSettings(){setting.shopee=$('settingShopee').checked;setting.ml=$('settingMl').checked;setting.auto=$('settingAuto').checked;setting.interval=$('settingInterval').value;if($('channelUrl'))setting.channelUrl=$('channelUrl').value.trim();if($('messageTemplate'))setting.messageTemplate=$('messageTemplate').value;Object.entries(setting).forEach(([k,v])=>{if(KEYS[k])localStorage.setItem(KEYS[k],String(v));});}
+function downloadBackup(){let data={app:'OFERTAS VIP',version:2.4,exportedAt:new Date().toISOString(),settings:setting,offers};let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='backup-ofertas-vip.json';a.click();URL.revokeObjectURL(a.href);toast('Backup preparado para baixar.');}
+
+function safeUrl(value){try{let u=new URL(String(value||'').trim());return (u.protocol==='https:'||u.protocol==='http:')?u:null;}catch{return null;}}
+function renderBatchCounts(){let ml=offers.filter(o=>o.store==='Mercado Livre');$('batchOfferCount').textContent=ml.length;$('batchPendingCount').textContent=ml.filter(o=>o.status==='pending').length;}
+function buildBatchSearches(){let terms=[...new Set($('batchKeywords').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean))].slice(0,25);$('batchSearchCount').textContent=terms.length;if(!terms.length){$('batchSearchLinks').innerHTML='<p class="batch-hint">Digite ao menos uma palavra-chave, uma por linha.</p>';return;}let html=terms.map((term,i)=>{let url='https://lista.mercadolivre.com.br/'+encodeURIComponent(term).replace(/%20/g,'-');return `<div class="batch-search-item"><div><b>${i+1}. ${escapeHtml(term)}</b><span>Pesquisa no site do Mercado Livre</span></div><a href="${url}" target="_blank" rel="noopener noreferrer">Abrir resultados ↗</a></div>`;}).join('');$('batchSearchLinks').innerHTML=html;localStorage.setItem('ov_batch_keywords',$('batchKeywords').value);}
+function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function deriveNameFromUrl(url,index){try{let u=new URL(url),part=decodeURIComponent(u.pathname.split('/').filter(Boolean).pop()||'');part=part.replace(/[-_]+/g,' ').replace(/\bMLB\d+\b/ig,'').trim();if(part.length>5)return part.slice(0,110);let id=(u.pathname.match(/MLB\d+/i)||[])[0];return id?'Produto '+id:'Produto Mercado Livre '+String(index).padStart(2,'0');}catch{return 'Produto Mercado Livre '+String(index).padStart(2,'0');}}
+function parseBatchLine(line,index){let cells;if(line.includes('|'))cells=line.split('|').map(x=>x.trim());else if(line.includes('\t'))cells=line.split('\t').map(x=>x.trim());else cells=[line.trim()];let name='',price='',link='',description='';if(cells.length>=3){[name,price,link]=cells;description=cells.slice(3).join(' | ');}else if(cells.length===2){if(safeUrl(cells[0])){link=cells[0];name=cells[1];}else{name=cells[0];link=cells[1];}}else{link=cells[0];}let u=safeUrl(link);if(!u)return null;return {name:name||deriveNameFromUrl(link,index),price,link:u.href,description,store:'Mercado Livre',status:'pending',createdAt:new Date().toISOString()};}
+function importBatchOffers(){let lines=$('batchImportInput').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);if(!lines.length){toast('Cole pelo menos um link ou uma linha de oferta.');return;}let added=0,dupes=0,invalid=0;lines.forEach((line,i)=>{let item=parseBatchLine(line,i+1);if(!item){invalid++;return;}if(offers.some(o=>o.link===item.link)){dupes++;return;}offers.push(item);added++;});render();renderBatchCounts();$('batchImportResult').textContent=`Importadas: ${added} · já existentes: ${dupes} · linhas ignoradas: ${invalid}.`;if(added)$('batchImportInput').value='';toast(`${added} oferta(s) importada(s) para a fila.`);}
+async function copyBatchAds(openChannel=false){let items=offers.filter(o=>o.store==='Mercado Livre'&&o.status==='pending');if(!items.length){toast('Não há ofertas do Mercado Livre pendentes.');return;}if(openChannel){const u=safeUrl(setting.channelUrl);if(!u||!/whatsapp\.com$/i.test(u.hostname)){toast('Cadastre o link do seu canal em Configurações primeiro.');return;}window.open(u.href,'_blank','noopener,noreferrer');}let text=items.map(o=>makeCopy(o)).join('\n\n━━━━━━━━━━━━━━━━━━━━\n\n');await copyText(text);items.forEach(o=>o.status='copied');render();renderBatchCounts();$('batchAdHint').textContent=`${items.length} anúncio(s) copiado(s). Cole manualmente no canal aberto ou em outro destino permitido pelas regras do programa.`;toast(`${items.length} anúncio(s) copiado(s).`);}
+function exportBatchCsv(){let items=offers.filter(o=>o.store==='Mercado Livre');if(!items.length){toast('Não há ofertas do Mercado Livre para exportar.');return;}let rows=[['Nome','Preço','Link','Descrição','Status','Criada em'],...items.map(o=>[o.name,o.price,o.link,o.description,o.status,o.createdAt])];let csv='\uFEFF'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');let blob=new Blob([csv],{type:'text/csv;charset=utf-8'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ofertas-mercado-livre.csv';a.click();URL.revokeObjectURL(a.href);toast('Arquivo CSV exportado.');}
+
+// Importação por link: consulta dados públicos quando a URL contém um ID direto do Mercado Livre.
+let quickResolvedOffer=null;let quickProductImage='';
+function setQuickStatus(message,type=''){$('quickLookupStatus').textContent=message;$('quickLookupStatus').className='quick-status'+(type?' '+type:'');}
+function detectStoreFromUrl(u){const h=u.hostname.toLowerCase();if(h.includes('shopee'))return 'Shopee';if(h.includes('mercadolivre')||h.includes('mercadolibre')||h==='meli.la'||h.endsWith('.meli.la'))return 'Mercado Livre';return 'Outra loja';}
+function extractMlItemId(u){const all=(u.pathname+' '+u.search+' '+u.hash).match(/MLB-?\d{8,}/ig)||[];if(!all.length)return null;return all[0].replace(/-/g,'').toUpperCase();}
+function formatBRL(value){if(typeof value!=='number'||!Number.isFinite(value))return '';return new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value);}
+function updateQuickPreview(){const item={name:$('quickName').value.trim()||'Nome do produto não informado',price:$('quickPrice').value.trim()||'Consulte o preço no link',description:$('quickDescription').value.trim(),link:$('quickProductUrl').value.trim(),store:quickResolvedOffer?.store||'Oferta'};$('quickMessagePreview').textContent=makeCopy(item);const card=$('quickProductCard'),img=$('quickProductImage');if(card){const hasName=$('quickName').value.trim()||quickProductImage;card.hidden=!hasName;$('quickCardName').textContent=$('quickName').value.trim()||'Produto identificado';$('quickCardPrice').textContent=$('quickPrice').value.trim()||'Preço a confirmar';if(quickProductImage){img.src=quickProductImage;img.hidden=false;}else{img.removeAttribute('src');img.hidden=true;}}}
+async function lookupQuickProduct(){
+ const raw=$('quickProductUrl').value.trim();const u=safeUrl(raw);
+ if(!u){setQuickStatus('Cole um endereço completo começando com https://.','error');return;}
+ const store=detectStoreFromUrl(u);quickResolvedOffer={link:u.href,store};quickProductImage='';$('openQuickProduct').href=u.href;$('openQuickProduct').style.display='inline-flex';$('quickName').value='';$('quickPrice').value='';$('quickDescription').value='';updateQuickPreview();
+ if(store==='Mercado Livre'){
+   const id=extractMlItemId(u);
+   if(!id){setQuickStatus('O link foi reconhecido como Mercado Livre, mas não contém o código MLB do produto. Links curtos meli.la escondem o código. Para buscar dados automaticamente, cole o link direto da página do produto (com MLB no endereço).','warn');return;}
+   setQuickStatus('Consultando os dados do produto no Mercado Livre…');
+   try{
+     const response=await fetch('https://api.mercadolibre.com/items/'+encodeURIComponent(id),{method:'GET',headers:{'Accept':'application/json'}});
+     if(!response.ok)throw new Error('A API respondeu HTTP '+response.status+'.');
+     const data=await response.json();
+     if(!data||!data.id||!data.title)throw new Error('A API não retornou os dados principais do anúncio.');
+     $('quickName').value=data.title;
+     $('quickPrice').value=formatBRL(Number(data.price));
+     quickProductImage=data.secure_thumbnail||data.thumbnail||(Array.isArray(data.pictures)&&data.pictures[0]?(data.pictures[0].secure_url||data.pictures[0].url):'')||'';
+     if(data.original_price&&Number(data.original_price)>Number(data.price))$('quickDescription').value='Preço de referência: '+formatBRL(Number(data.original_price))+'. Confira o valor atual no anúncio.';
+     quickResolvedOffer={link:u.href,store:'Mercado Livre',name:data.title,price:$('quickPrice').value,description:$('quickDescription').value,itemId:data.id,image:quickProductImage};
+     setQuickStatus('Dados encontrados: '+data.title+'. Confira o preço e o link de afiliada antes de adicionar à fila.','good');updateQuickPreview();
+   }catch(err){setQuickStatus('Não foi possível consultar os dados automaticamente. A API pode exigir autenticação ou bloquear a consulta direta do navegador. Nenhum preço foi inventado. Abra o produto, confira o preço e preencha Nome e Preço manualmente. Detalhe: '+err.message,'warn');}
+ }else if(store==='Shopee'){
+   setQuickStatus('Link da Shopee reconhecido. A página estática do OFERTAS VIP não tem acesso à API de afiliados da Shopee, então não consegue confirmar nome e preço somente pelo link. Abra o produto e preencha os dados abaixo; o link colado será mantido.','warn');
+ }else{
+   setQuickStatus('Loja não reconhecida automaticamente. O link será mantido, mas confira e preencha nome e preço manualmente.','warn');
+ }
+}
+function addQuickOffer(){
+ const u=safeUrl($('quickProductUrl').value.trim());if(!u){setQuickStatus('Cole primeiro um link válido de produto.','error');return;}
+ const name=$('quickName').value.trim();if(!name){setQuickStatus('O nome do produto ainda não foi obtido. Preencha o nome conferindo a página do produto antes de adicionar.','warn');$('quickName').focus();return;}
+ if(offers.some(o=>o.link===u.href)){toast('Esse link já está cadastrado na fila.');return;}
+ const store=quickResolvedOffer?.store||detectStoreFromUrl(u);
+ offers.push({name,store:store==='Outra loja'?'Mercado Livre':store,price:$('quickPrice').value.trim(),link:u.href,description:$('quickDescription').value.trim(),image:quickProductImage||'',status:'pending',createdAt:new Date().toISOString(),itemId:quickResolvedOffer?.itemId||''});
+ render();renderBatchCounts();toast('Oferta adicionada à fila.');setQuickStatus('Oferta salva na fila. Confira a mensagem abaixo e use “Copiar anúncio e abrir canal” para concluir a publicação manualmente.','good');updateQuickPreview();
+}
+function saveQuickChannel(){const raw=$('quickChannelUrl').value.trim();if(!raw){toast('Cole o link de convite do seu canal.');return;}const u=safeUrl(raw);if(!u||!/^([a-z0-9-]+\.)*whatsapp\.com$/i.test(u.hostname)||!u.pathname.toLowerCase().includes('/channel/')){toast('Use um link válido do tipo https://whatsapp.com/channel/...');return;}setting.channelUrl=u.href;localStorage.setItem(KEYS.channelUrl,u.href);$('channelUrl').value=u.href;$('quickChannelState').textContent='Canal salvo neste navegador: '+u.href;toast('Link do canal salvo.');}
+function updateQuickChannelState(){const target=$('quickChannelState');if(!target)return;target.textContent=setting.channelUrl?'Canal configurado: '+setting.channelUrl:'Nenhum canal configurado neste navegador.';}
+async function copyAndOpenQuickChannel(){
+ const text=$('quickMessagePreview').textContent.trim();if(!text||text.startsWith('Cole um link')){toast('Primeiro carregue ou preencha os dados do produto.');return;}
+ const u=safeUrl(setting.channelUrl);if(!u){toast('Salve o link do seu Canal do WhatsApp primeiro.');$('quickChannelUrl').focus();return;}
+ const opened=window.open(u.href,'_blank','noopener,noreferrer');await copyText(text);
+ if(quickResolvedOffer){const found=offers.find(o=>o.link===quickResolvedOffer.link);if(found&&found.status==='pending'){found.status='copied';render();}}
+ toast(opened?'Anúncio copiado e canal aberto. Cole e publique manualmente.':'Anúncio copiado. O navegador bloqueou a abertura do canal; abra pelo link salvo.');
+}
+
+// Eventos da tela Importar link
+$('lookupProduct').addEventListener('click',lookupQuickProduct);
+$('quickProductUrl').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();lookupQuickProduct();}});
+['quickName','quickPrice','quickDescription','quickProductUrl'].forEach(id=>$(id).addEventListener('input',updateQuickPreview));
+$('clearQuickProduct').addEventListener('click',()=>{$('quickProductUrl').value='';$('quickName').value='';$('quickPrice').value='';$('quickDescription').value='';quickResolvedOffer=null;quickProductImage='';$('openQuickProduct').style.display='none';setQuickStatus('Cole um link direto de produto do Mercado Livre para tentar consultar os dados disponíveis. Links curtos e links da Shopee podem exigir integração própria.');updateQuickPreview();});
+$('quickAddOffer').addEventListener('click',addQuickOffer);
+$('saveQuickChannel').addEventListener('click',saveQuickChannel);
+$('openQuickChannel').addEventListener('click',()=>{if(!openSavedChannel())$('quickChannelUrl').focus();});
+$('copyOpenQuickChannel').addEventListener('click',copyAndOpenQuickChannel);
+$('goMessageSettings').addEventListener('click',()=>navigate('settings'));
+$('saveQuickTemplate').addEventListener('click',()=>{const value=$('quickTemplateInput').value.trim();if(!value){toast('Digite o texto padrão antes de salvar.');return;}setting.messageTemplate=value;localStorage.setItem(KEYS.messageTemplate,value);$('messageTemplate').value=value;renderMessagePreview();updateQuickPreview();toast('Texto padrão salvo e aplicado às ofertas.');});
+$('resetQuickTemplate').addEventListener('click',()=>{$('quickTemplateInput').value=DEFAULT_MESSAGE_TEMPLATE;setting.messageTemplate=DEFAULT_MESSAGE_TEMPLATE;localStorage.setItem(KEYS.messageTemplate,DEFAULT_MESSAGE_TEMPLATE);$('messageTemplate').value=DEFAULT_MESSAGE_TEMPLATE;renderMessagePreview();updateQuickPreview();toast('Modelo padrão restaurado.');});
+$('quickTemplateInput').addEventListener('input',()=>{setting.messageTemplate=$('quickTemplateInput').value;localStorage.setItem(KEYS.messageTemplate,setting.messageTemplate);$('messageTemplate').value=setting.messageTemplate;updateQuickPreview();});
+$('quickChannelUrl').addEventListener('input',()=>{if($('channelUrl'))$('channelUrl').value=$('quickChannelUrl').value;});
+
 // Navigation and controls
 document.querySelectorAll('.nav-btn').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.goto)));
 $('menuToggle').addEventListener('click',()=>$('sidebar').classList.toggle('open'));$('sideNew').addEventListener('click',openModal);$('newOffer').addEventListener('click',openModal);$('newOffer2').addEventListener('click',openModal);$('modalClose').addEventListener('click',closeModal);$('modalCancel').addEventListener('click',closeModal);$('offerModal').addEventListener('click',e=>{if(e.target===$('offerModal'))closeModal();});
@@ -149,11 +360,29 @@ $('offerForm').addEventListener('submit',e=>{e.preventDefault();let name=$('offe
 $('offerSearch').addEventListener('input',filterOffers);$('storeFilter').addEventListener('change',filterOffers);$('statusFilter').addEventListener('change',filterOffers);
 ['settingShopee','settingMl','settingAuto','settingInterval'].forEach(id=>$(id).addEventListener('change',()=>{storeSettings();toast('Preferências salvas neste navegador.');}));
 $('backupBtn').addEventListener('click',downloadBackup);$('exportTop').addEventListener('click',downloadBackup);$('exportReport').addEventListener('click',downloadBackup);
-$('importFile').addEventListener('change',async e=>{let f=e.target.files[0];if(!f)return;try{let obj=JSON.parse(await f.text());let incoming=Array.isArray(obj)?obj:obj.offers;if(!Array.isArray(incoming))throw new Error('Formato inválido');let n=0;incoming.forEach(o=>{if(o&&o.name&&o.link&&!offers.some(x=>x.link===o.link)){offers.push({...o,status:o.status||'pending',createdAt:o.createdAt||new Date().toISOString()});n++;}});if(obj.settings){Object.entries(obj.settings).forEach(([k,v])=>{if(k in setting)setting[k]=String(v);});$('settingShopee').checked=setting.shopee==='true'||setting.shopee===true;$('settingMl').checked=setting.ml==='true'||setting.ml===true;$('settingAuto').checked=setting.auto==='true'||setting.auto===true;$('settingInterval').value=setting.interval||'30';storeSettings();}render();toast(`${n} oferta(s) importada(s).`);}catch{toast('Não foi possível importar este arquivo JSON.');}e.target.value='';});
+$('importFile').addEventListener('change',async e=>{let f=e.target.files[0];if(!f)return;try{let obj=JSON.parse(await f.text());let incoming=Array.isArray(obj)?obj:obj.offers;if(!Array.isArray(incoming))throw new Error('Formato inválido');let n=0;incoming.forEach(o=>{if(o&&o.name&&o.link&&!offers.some(x=>x.link===o.link)){offers.push({...o,status:o.status||'pending',createdAt:o.createdAt||new Date().toISOString()});n++;}});if(obj.settings){Object.entries(obj.settings).forEach(([k,v])=>{if(k in setting)setting[k]=String(v);});$('settingShopee').checked=setting.shopee==='true'||setting.shopee===true;$('settingMl').checked=setting.ml==='true'||setting.ml===true;$('settingAuto').checked=setting.auto==='true'||setting.auto===true;$('settingInterval').value=setting.interval||'30';$('channelUrl').value=setting.channelUrl||'';$('messageTemplate').value=setting.messageTemplate||DEFAULT_MESSAGE_TEMPLATE;storeSettings();renderMessagePreview();}render();toast(`${n} oferta(s) importada(s).`);}catch{toast('Não foi possível importar este arquivo JSON.');}e.target.value='';});
 $('clearAll').addEventListener('click',()=>{if(confirm('Tem certeza que deseja apagar todas as ofertas salvas neste navegador? Faça backup antes.')){offers=[];render();toast('Ofertas removidas.');}});
+
+$('buildSearches').addEventListener('click',buildBatchSearches);
+$('clearSearches').addEventListener('click',()=>{$('batchKeywords').value='';$('batchSearchLinks').innerHTML='<p class="batch-hint">Digite palavras-chave para montar as pesquisas.</p>';$('batchSearchCount').textContent='0';localStorage.removeItem('ov_batch_keywords');});
+$('importBatch').addEventListener('click',importBatchOffers);
+$('clearBatchInput').addEventListener('click',()=>{$('batchImportInput').value='';$('batchImportResult').textContent='';});
+$('copyBatchAds').addEventListener('click',()=>copyBatchAds(false));
+$('copyBatchAndOpenChannel').addEventListener('click',()=>copyBatchAds(true));
+$('exportBatchCsv').addEventListener('click',exportBatchCsv);
+$('saveChannelLink').addEventListener('click',()=>{const raw=$('channelUrl').value.trim();if(!raw){setting.channelUrl='';localStorage.removeItem(KEYS.channelUrl);toast('Link do canal removido.');return;}const u=safeUrl(raw);if(!u||!/^([a-z0-9-]+\.)*whatsapp\.com$/i.test(u.hostname)||!u.pathname.toLowerCase().includes('/channel/')){toast('Cole um link de convite válido do tipo https://whatsapp.com/channel/...');return;}setting.channelUrl=u.href;localStorage.setItem(KEYS.channelUrl,setting.channelUrl);if($('quickChannelUrl'))$('quickChannelUrl').value=setting.channelUrl;updateQuickChannelState();toast('Link do seu canal salvo neste navegador.');});
+$('openChannel').addEventListener('click',openSavedChannel);
+$('saveMessageTemplate').addEventListener('click',()=>{const value=$('messageTemplate').value.trim();if(!value){toast('Digite o texto padrão antes de salvar.');return;}setting.messageTemplate=value;localStorage.setItem(KEYS.messageTemplate,value);renderMessagePreview();toast('Texto padrão salvo. Ele será usado nos anúncios das ofertas.');});
+$('resetMessageTemplate').addEventListener('click',()=>{$('messageTemplate').value=DEFAULT_MESSAGE_TEMPLATE;setting.messageTemplate=DEFAULT_MESSAGE_TEMPLATE;localStorage.setItem(KEYS.messageTemplate,DEFAULT_MESSAGE_TEMPLATE);renderMessagePreview();toast('Modelo padrão restaurado.');});
+$('messageTemplate').addEventListener('input',()=>{setting.messageTemplate=$('messageTemplate').value;if($('quickTemplateInput'))$('quickTemplateInput').value=setting.messageTemplate;renderMessagePreview();updateQuickPreview();});
+$('channelUrl').addEventListener('change',()=>{setting.channelUrl=$('channelUrl').value.trim();});
+$('batchKeywords').value=localStorage.getItem('ov_batch_keywords')||'';
+renderBatchCounts();
+
 // Restore settings
-$('settingShopee').checked=setting.shopee;$('settingMl').checked=setting.ml;$('settingAuto').checked=setting.auto;$('settingInterval').value=setting.interval;
+$('settingShopee').checked=setting.shopee;$('settingMl').checked=setting.ml;$('settingAuto').checked=setting.auto;$('settingInterval').value=setting.interval;$('channelUrl').value=setting.channelUrl;$('quickChannelUrl').value=setting.channelUrl;$('messageTemplate').value=setting.messageTemplate;$('quickTemplateInput').value=setting.messageTemplate;updateQuickChannelState();
 $('offerStore').value=setting.shopee?'Shopee':'Mercado Livre';
+renderMessagePreview();
 render();
 })();
 </script>
