@@ -129,7 +129,7 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;
           <div class="panel-head"><div><h2 class="panel-title">1. Cole o link do produto</h2><div class="panel-sub">Para manter a comissão, prefira seu link de afiliada. A consulta de dados depende do acesso permitido pela loja.</div></div><span class="platform-tag">Produto</span></div>
           <label class="form-group"><span>Link do produto ou link de afiliada</span><input id="quickProductUrl" type="url" placeholder="Cole aqui o link completo do produto..." autocomplete="url"></label>
           <div class="quick-buttons"><button class="btn btn-primary" id="lookupProduct">Buscar dados e montar oferta</button><button class="btn btn-secondary" id="clearQuickProduct">Limpar</button></div>
-          <div id="quickLookupStatus" class="quick-status" role="status">Mercado Livre: a consulta tenta usar o código MLB do link. Shopee: a leitura automática depende da Open API de afiliados autorizada na sua conta.</div>
+          <div id="quickLookupStatus" class="quick-status" role="status">Mercado Livre: aceita link direto com MLB e tenta consultar links curtos meli.la por um serviço externo de dados. Shopee: a leitura automática depende da Open API de afiliados autorizada na sua conta.</div>
           <div class="quick-product-card" id="quickProductCard" hidden>
             <img id="quickProductImage" alt="Imagem do produto" hidden>
             <div><b id="quickCardName">Produto</b><span id="quickCardPrice">Preço a confirmar</span></div>
@@ -291,29 +291,61 @@ function exportBatchCsv(){let items=offers.filter(o=>o.store==='Mercado Livre');
 let quickResolvedOffer=null;let quickProductImage='';
 function setQuickStatus(message,type=''){$('quickLookupStatus').textContent=message;$('quickLookupStatus').className='quick-status'+(type?' '+type:'');}
 function detectStoreFromUrl(u){const h=u.hostname.toLowerCase();if(h.includes('shopee'))return 'Shopee';if(h.includes('mercadolivre')||h.includes('mercadolibre')||h==='meli.la'||h.endsWith('.meli.la'))return 'Mercado Livre';return 'Outra loja';}
-function extractMlItemId(u){const all=(u.pathname+' '+u.search+' '+u.hash).match(/MLB-?\d{8,}/ig)||[];if(!all.length)return null;return all[0].replace(/-/g,'').toUpperCase();}
+function extractMlItemId(u){const all=(u.pathname+' '+u.search+' '+u.hash).match(/MLB-?\d{7,}/ig)||[];if(!all.length)return null;return all[0].replace(/-/g,'').toUpperCase();}
+function isMlShortLink(u){const h=u.hostname.toLowerCase();return h==='meli.la'||h.endsWith('.meli.la')||(h==='mercadolivre.com'&&u.pathname.toLowerCase().startsWith('/sec/'))||(h==='www.mercadolivre.com.br'&&u.pathname.toLowerCase().startsWith('/sec/'));}
 function formatBRL(value){if(typeof value!=='number'||!Number.isFinite(value))return '';return new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value);}
+async function lookupMlShortLink(shortUrl){
+  // Serviço externo de consulta de links curtos do Mercado Livre. Não é uma API oficial do programa de afiliados.
+  const endpoint='https://mercado-libre-scraper.omkar.cloud/products/short-link?link='+encodeURIComponent(shortUrl);
+  const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),20000);
+  try{
+    const response=await fetch(endpoint,{method:'GET',headers:{'Accept':'application/json'},signal:controller.signal});
+    if(!response.ok)throw new Error('O serviço de consulta respondeu HTTP '+response.status+'.');
+    const data=await response.json();
+    const results=Array.isArray(data.results)?data.results:[];
+    if(!results.length)throw new Error('O link curto não retornou produtos. Confira se ainda está ativo.');
+    const item=results[0];
+    if(!item.title)throw new Error('O serviço não retornou o nome do produto.');
+    const current=item.price?.current?.amount ?? item.price?.amount ?? item.current_price ?? item.price;
+    const previous=item.price?.previous?.amount ?? item.previous_price ?? null;
+    const image=item.images?.[0]?.link || item.image || item.thumbnail || item.pictures?.[0]?.secure_url || '';
+    const description=item.description || (item.highlights||[]).join(' · ') || (previous&&current&&Number(previous)>Number(current)?'Preço anterior: '+formatBRL(Number(previous))+'. Confira o preço atual no anúncio.':'');
+    return {item,name:item.title,price:formatBRL(Number(current)),image,description,itemId:item.id||item.product_id||'',count:results.length,canonicalUrl:item.link||''};
+  }finally{clearTimeout(timer);}
+}
 function updateQuickPreview(){const item={name:$('quickName').value.trim()||'Nome do produto não informado',price:$('quickPrice').value.trim()||'Consulte o preço no link',description:$('quickDescription').value.trim(),link:$('quickProductUrl').value.trim(),store:quickResolvedOffer?.store||'Oferta'};$('quickMessagePreview').textContent=makeCopy(item);const card=$('quickProductCard'),img=$('quickProductImage');if(card){const hasName=$('quickName').value.trim()||quickProductImage;card.hidden=!hasName;$('quickCardName').textContent=$('quickName').value.trim()||'Produto identificado';$('quickCardPrice').textContent=$('quickPrice').value.trim()||'Preço a confirmar';if(quickProductImage){img.src=quickProductImage;img.hidden=false;}else{img.removeAttribute('src');img.hidden=true;}}}
 async function lookupQuickProduct(){
  const raw=$('quickProductUrl').value.trim();const u=safeUrl(raw);
  if(!u){setQuickStatus('Cole um endereço completo começando com https://.','error');return;}
  const store=detectStoreFromUrl(u);quickResolvedOffer={link:u.href,store};quickProductImage='';$('openQuickProduct').href=u.href;$('openQuickProduct').style.display='inline-flex';$('quickName').value='';$('quickPrice').value='';$('quickDescription').value='';updateQuickPreview();
  if(store==='Mercado Livre'){
-   const id=extractMlItemId(u);
-   if(!id){setQuickStatus('O link foi reconhecido como Mercado Livre, mas não contém o código MLB do produto. Links curtos meli.la escondem o código. Para buscar dados automaticamente, cole o link direto da página do produto (com MLB no endereço).','warn');return;}
-   setQuickStatus('Consultando os dados do produto no Mercado Livre…');
+   setQuickStatus(isMlShortLink(u)?'Reconheci o link curto do Mercado Livre. Consultando o destino e os dados do produto…':'Consultando os dados do produto no Mercado Livre…');
    try{
+     if(isMlShortLink(u)){
+       const resolved=await lookupMlShortLink(u.href);
+       $('quickName').value=resolved.name;
+       $('quickPrice').value=resolved.price;
+       $('quickDescription').value=resolved.description;
+       quickProductImage=resolved.image;
+       // Mantém o link curto original, pois ele pode conter o rastreamento de afiliada.
+       quickResolvedOffer={link:u.href,store:'Mercado Livre',name:resolved.name,price:resolved.price,description:resolved.description,itemId:resolved.itemId,image:resolved.image,canonicalUrl:resolved.canonicalUrl};
+       const multi=resolved.count>1?' O link contém '+resolved.count+' produtos; carreguei o primeiro resultado.':'';
+       setQuickStatus('Dados encontrados: '+resolved.name+'. Preço: '+(resolved.price||'não retornado')+'. O link original foi preservado.'+multi+' Confira os dados antes de adicionar à fila. Consulta realizada por serviço externo, não oficial do programa de afiliados.','good');
+       updateQuickPreview();return;
+     }
+     const id=extractMlItemId(u);
+     if(!id){setQuickStatus('Este link do Mercado Livre não tem um código de anúncio reconhecível. Cole um link meli.la, mercadolivre.com/sec ou a página direta com MLB no endereço.','warn');return;}
      const response=await fetch('https://api.mercadolibre.com/items/'+encodeURIComponent(id),{method:'GET',headers:{'Accept':'application/json'}});
      if(!response.ok)throw new Error('A API respondeu HTTP '+response.status+'.');
      const data=await response.json();
-     if(!data||!data.id||!data.title)throw new Error('A API não retornou os dados principais do anúncio.');
+     if(!data||!data.id||!data.title)throw new Error('A consulta não retornou os dados principais do anúncio.');
      $('quickName').value=data.title;
      $('quickPrice').value=formatBRL(Number(data.price));
      quickProductImage=data.secure_thumbnail||data.thumbnail||(Array.isArray(data.pictures)&&data.pictures[0]?(data.pictures[0].secure_url||data.pictures[0].url):'')||'';
      if(data.original_price&&Number(data.original_price)>Number(data.price))$('quickDescription').value='Preço de referência: '+formatBRL(Number(data.original_price))+'. Confira o valor atual no anúncio.';
      quickResolvedOffer={link:u.href,store:'Mercado Livre',name:data.title,price:$('quickPrice').value,description:$('quickDescription').value,itemId:data.id,image:quickProductImage};
      setQuickStatus('Dados encontrados: '+data.title+'. Confira o preço e o link de afiliada antes de adicionar à fila.','good');updateQuickPreview();
-   }catch(err){setQuickStatus('Não foi possível consultar os dados automaticamente. A API pode exigir autenticação ou bloquear a consulta direta do navegador. Nenhum preço foi inventado. Abra o produto, confira o preço e preencha Nome e Preço manualmente. Detalhe: '+err.message,'warn');}
+   }catch(err){setQuickStatus('Não foi possível consultar os dados automaticamente. O link curto pode estar indisponível, o serviço externo pode estar fora do ar ou a consulta pode ter sido bloqueada pelo navegador. Nenhum preço foi inventado. Detalhe: '+err.message,'warn');}
  }else if(store==='Shopee'){
    setQuickStatus('Link da Shopee reconhecido. A página estática do OFERTAS VIP não tem acesso à API de afiliados da Shopee, então não consegue confirmar nome e preço somente pelo link. Abra o produto e preencha os dados abaixo; o link colado será mantido.','warn');
  }else{
